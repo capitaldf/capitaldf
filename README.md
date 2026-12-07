@@ -52,8 +52,8 @@ mas você pode adicionar a sua própria, seguindo esse [tutorial](https://github
 <p align="center">
   <img src="https://raw.githubusercontent.com/capitaldf/capitaldf/output/pacman-contribution-graph-dark.svg" width="100%" />
 </p>
-![Naruto Kurama](naruto-kurama-animation.gif)
 
+![Naruto Kurama](https://raw.githubusercontent.com/capitaldf/capitaldf/main/naruto-kurama-animation.gif)
 
 
 
