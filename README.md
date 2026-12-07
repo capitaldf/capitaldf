@@ -43,6 +43,16 @@ mas você pode adicionar a sua própria, seguindo esse [tutorial](https://github
 > Status: ACCESS GRANTED
 ```
 
+<h2 align="center"></h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/capitaldf/capitaldf/output/pacman-contribution-graph.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/capitaldf/capitaldf/output/pacman-contribution-graph-dark.svg" width="100%" />
+</p>
+
 
 
 
